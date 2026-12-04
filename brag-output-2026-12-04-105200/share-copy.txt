@@ -1,0 +1,1 @@
+Sistema travou? Na Central de Chamados RFG você abre o chamado sem login, em menos de 1 minuto, e já sai com protocolo e prazos. O time assume, quem quiser entra junto, e tudo aparece no Notion na coluna de cada um.
